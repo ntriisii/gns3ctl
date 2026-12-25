@@ -1,0 +1,10 @@
+{
+  "host": "localhost",
+  "port": 3080,
+  "username": "admin",
+  "password": "admin",
+  "use_https": false,
+  "verify_ssl": true,
+  "timeout": 30.0,
+  "project": null
+}
